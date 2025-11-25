@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Eternal Agony: The Last Resonance</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              serif: ['Cinzel', 'serif'],
+              novel: ['Cormorant Garamond', 'serif'],
+              sans: ['Lato', 'sans-serif'],
+            },
+            colors: {
+              'void-black': '#0a0a0a',
+              'agony-red': '#4a0404',
+              'resonance-gold': '#d4af37',
+              'mist-gray': '#a8a29e',
+            },
+            animation: {
+              'fade-in': 'fadeIn 1s ease-out',
+              'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+              'pulse-soft': 'pulseSoft 3s ease-in-out infinite',
+              'pulse-red': 'pulseRed 5s ease-in-out infinite',
+              'float': 'float 7s ease-in-out infinite',
+              'float-subtle': 'floatSubtle 3s ease-in-out infinite',
+              'flicker': 'flicker 4s infinite',
+              'pulse-glow': 'pulseGlow 3s ease-in-out infinite',
+              'spin-slow': 'spin 8s linear infinite',
+              'glitch': 'glitch 2s infinite',
+              'breathe': 'breathe 4s ease-in-out infinite',
+              'tilt': 'tilt 4s ease-in-out infinite',
+              'fade-in-out': 'fadeInOut 2s infinite',
+              'slash': 'slash 0.4s cubic-bezier(0.4, 0, 0.2, 1) forwards',
+            },
+            keyframes: {
+              fadeIn: {
+                '0%': { opacity: '0' },
+                '100%': { opacity: '1' },
+              },
+              fadeInOut: {
+                '0%, 100%': { opacity: '0.4' },
+                '50%': { opacity: '1' },
+              },
+              float: {
+                '0%': { transform: 'translateY(100%) scale(1)', opacity: '0' },
+                '20%': { opacity: '0.8' },
+                '80%': { opacity: '0.4' },
+                '100%': { transform: 'translateY(-100%) scale(0)', opacity: '0' },
+              },
+              floatSubtle: {
+                '0%, 100%': { transform: 'translateY(0)' },
+                '50%': { transform: 'translateY(-5px)' },
+              },
+              pulseSoft: {
+                '0%, 100%': { opacity: '0.4', transform: 'scale(1)' },
+                '50%': { opacity: '1', transform: 'scale(1.1)' },
+              },
+              pulseRed: {
+                '0%, 100%': { opacity: '0.1', transform: 'scale(0.95)' },
+                '50%': { opacity: '0.4', transform: 'scale(1.05)' },
+              },
+              flicker: {
+                '0%, 85%': { opacity: '1', filter: 'brightness(1)' },
+                '86%': { opacity: '0.6', filter: 'brightness(0.8)' },
+                '87%': { opacity: '1', filter: 'brightness(1.2)' },
+                '88%': { opacity: '0.8' },
+                '89%': { opacity: '1' },
+                '90%': { opacity: '0.3', filter: 'blur(1px)' },
+                '91%, 100%': { opacity: '1' },
+              },
+              pulseGlow: {
+                 '0%, 100%': { boxShadow: '0 0 5px rgba(212,175,55,0.2)' },
+                 '50%': { boxShadow: '0 0 20px rgba(212,175,55,0.5)' },
+              },
+              glitch: {
+                '0%': { transform: 'translate(0)' },
+                '20%': { transform: 'translate(-2px, 2px)' },
+                '40%': { transform: 'translate(-2px, -2px)' },
+                '60%': { transform: 'translate(2px, 2px)' },
+                '80%': { transform: 'translate(2px, -2px)' },
+                '100%': { transform: 'translate(0)' },
+              },
+              breathe: {
+                '0%, 100%': { transform: 'scale(1)' },
+                '50%': { transform: 'scale(1.05)' },
+              },
+              tilt: {
+                '0%, 100%': { transform: 'rotate(-2deg)' },
+                '50%': { transform: 'rotate(2deg)' },
+              },
+              slash: {
+                '0%': { transform: 'translateX(-100%) skewX(-20deg)', opacity: '0' },
+                '10%': { opacity: '1' },
+                '100%': { transform: 'translateX(200%) skewX(-20deg)', opacity: '0' }
+              }
+            }
+          },
+        },
+      }
+    </script>
+    <style>
+      body {
+        background-color: #050505;
+        color: #e5e5e5;
+        overflow: hidden; /* App handles scrolling */
+      }
+      .scrollbar-hide::-webkit-scrollbar {
+          display: none;
+      }
+      .scrollbar-hide {
+          -ms-overflow-style: none;
+          scrollbar-width: none;
+      }
+      /* Custom shadow for icons */
+      .shadow-glow {
+        filter: drop-shadow(0 0 4px rgba(255,255,255,0.2));
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.30.0"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
